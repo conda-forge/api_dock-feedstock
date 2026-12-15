@@ -1,5 +1,5 @@
 context:
-  version: "0.10.0"
+  version: "0.12.0"
 
 package:
   name: "api_dock"
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/api-dock/api_dock-${{ version }}.tar.gz
-  sha256: b7ef67fbf19c40591760d62247310c2ca8513dfbce790a6733c6d364d0db627a
+  sha256: 4bce65d6d4f51bdac5d3d705e3254a7ec93b97e23afcf423b257dcf0331883ef
 
 build:
   number: 0
